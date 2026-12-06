@@ -98,6 +98,34 @@ Use the **Windows x64** BepInEx 5 build and set the launch option:
 WINEDLLOVERRIDES="winhttp=n,b" %command%
 ```
 
+## Steam Workshop
+
+The game's built-in uploader uses the plugin folder as the Workshop content and
+looks for a preview named after the DLL:
+
+```
+SolarExpanse.MarketIntelligence.png
+```
+
+Upload from the in-game console **on the title/main-menu screen**, where the
+mods controller is loaded:
+
+```
+SendToWorkshop jason.solarexpanse.marketintelligence "BepInEx"
+```
+
+For later updates, pass the Workshop ID as the third argument:
+
+```
+SendToWorkshop jason.solarexpanse.marketintelligence "BepInEx" 3851609748
+```
+
+> **The open console swallows every mouse click.** Its uploader raises an "OK"
+> alert that cannot be clicked while the console is up, and every click is
+> dropped (the game often plays its error beep). Close the console first with
+> the **X button in its upper-left corner**, then click **OK**. Do not expect the
+> console key or keyboard focus to close it; the X is the reliable way.
+
 ## Build
 
 ```bash
