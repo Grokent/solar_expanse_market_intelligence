@@ -8,6 +8,12 @@ A BepInEx 5 / Harmony mod for **Solar Expanse** that adds a **SPREAD** column to
 the marketplace offer book, showing how far every offer is from the station's
 market value at a glance.
 
+The marketplace throws a lot at the player at once: dozens of resources, several
+stations, and prices that move as companies trade. Expecting anyone to remember
+what every resource is worth, and to compare each offer against that number
+before it scrolls away, is busywork. Market Intelligence does that comparison
+for you, so the decision is about the deal rather than about memory.
+
 - **Red/orange ▲ 12%** — the offer is 12% **above** market value.
 - **Blue ▼ 8%** — the offer is 8% **below** market value.
 
