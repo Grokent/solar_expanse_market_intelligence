@@ -1,0 +1,18 @@
+Market Intelligence adds a SPREAD column to the Solar Expanse marketplace.
+
+The market already has a fair price for every resource at every station - the market value. Every offer sits above or below it, but the game never tells you by how much. You have to compare the offer price against the market price in your head, every row.
+
+This mod does that comparison for you. A new column between QTY and BUY / SELL shows a red up arrow and a percentage when an offer is above market value, or a blue down arrow and a percentage when it is below.
+
+For example: a sell offer at 1,240 when the station's market value is 1,100 shows "UP 13%". A buy offer at 980 shows "DOWN 11%". You can see instantly which offers are close to fair value and which are asking for a premium.
+
+It also adds the market value and the exact deviation to the resource tooltip, and to the accept-offer dialog.
+
+Six colour palettes are built in, including deuteranopia, protanopia and tritanopia safe options, plus high contrast and monochrome. The arrow shape always shows the direction too, so colour is never the only signal.
+
+Requires BepInEx 5 (Windows x64).
+
+Linux / Steam Deck: install the Windows x64 BepInEx 5 build and add the launch option:
+WINEDLLOVERRIDES="winhttp=n,b" %command%
+
+Version 1.0.0
