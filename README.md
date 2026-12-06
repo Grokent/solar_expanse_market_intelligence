@@ -60,6 +60,17 @@ direction, so colour is never the only signal.
 
 ## Config
 
+Start the game once with the mod installed; BepInEx then creates the file. Open
+it in any text editor, change the values, save, and restart the game.
+
+- **Windows:** `steamapps\common\Solar Expanse\BepInEx\config\jason.solarexpanse.marketintelligence.cfg`
+- **Linux / Steam Deck:** `~/.local/share/Steam/steamapps/common/Solar Expanse/BepInEx/config/jason.solarexpanse.marketintelligence.cfg`
+
+To change the colourblind palette, find `[Display]` and set `Palette` to
+`Deuteranopia`, `Protanopia`, `Tritanopia`, `HighContrast`, `Monochrome` or
+`Custom`. With `Custom`, the colours come from `AboveMarket` / `BelowMarket` in
+the `[Colors]` section.
+
 `BepInEx/config/jason.solarexpanse.marketintelligence.cfg`:
 
 ```ini

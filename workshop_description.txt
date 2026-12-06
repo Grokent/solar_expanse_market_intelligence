@@ -8,6 +8,24 @@ A SPREAD column between QTY and BUY / SELL that compares every offer to the stat
 
 Six colour palettes are built in, including deuteranopia, protanopia and tritanopia safe options, plus high contrast and monochrome. The arrow shape always shows the direction too, so colour is never the only signal.
 
+[h3]Choosing a colourblind palette[/h3]
+
+Start the game once with the mod installed. BepInEx then creates the config file:
+
+Windows:
+steamapps\common\Solar Expanse\BepInEx\config\jason.solarexpanse.marketintelligence.cfg
+
+Linux / Steam Deck:
+~/.local/share/Steam/steamapps/common/Solar Expanse/BepInEx/config/jason.solarexpanse.marketintelligence.cfg
+
+Open that file in any text editor (Notepad is fine), find the [Display] section, and change:
+
+Palette = Default
+
+to one of: Deuteranopia, Protanopia, Tritanopia, HighContrast, Monochrome or Custom.
+
+Save the file and restart the game. With Palette = Custom, the exact colours are set by AboveMarket and BelowMarket in the [Colors] section of the same file.
+
 [h3]Requires BepInEx 5 (Windows x64).[/h3]
 Linux / Steam Deck: install the Windows x64 BepInEx 5 build and add the launch option:
 WINEDLLOVERRIDES="winhttp=n,b" %command%
