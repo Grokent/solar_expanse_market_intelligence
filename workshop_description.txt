@@ -6,6 +6,10 @@ The marketplace puts a lot in front of you at once: dozens of resources across s
 
 A SPREAD column between QTY and BUY / SELL that compares every offer to the station's market value and shows the difference as a percentage: a red up arrow when the offer is above market, a blue down arrow when it is below. The same number appears in the accept-offer dialog, and the resource tooltip shows the market value and the exact deviation. No more memorising prices - the game does the comparison, so the decision is about the deal instead of about memory.
 
+[h3]Suggested price[/h3]
+
+The new-offer dialog now shows a Suggested: $X line centered under the price-per-unit box. It is anchored to the local station's market value and nudged toward the median competing offer on the other side of the book, so it works at Mars or a station as well as it does at Earth. A sell suggestion sits at or just above market; a buy suggestion sits at or just below market. With no competing offers it simply shows the local market value. The line updates when you change the station, resource or buy/sell side, and the dialog has been given a little more room so it does not crowd the quantity controls.
+
 Six colour palettes are built in, including deuteranopia, protanopia and tritanopia safe options, plus high contrast and monochrome. The arrow shape always shows the direction too, so colour is never the only signal.
 
 [h3]Choosing a colourblind palette[/h3]
@@ -30,6 +34,6 @@ Save the file and restart the game. With Palette = Custom, the exact colours are
 Linux / Steam Deck: install the Windows x64 BepInEx 5 build and add the launch option:
 WINEDLLOVERRIDES="winhttp=n,b" %command%
 
-Version 1.0.0
+Version 1.1.0
 
 Source: https://github.com/Grokent/solar_expanse_market_intelligence

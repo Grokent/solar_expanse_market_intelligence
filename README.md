@@ -5,8 +5,9 @@
 # Market Intelligence
 
 A BepInEx 5 / Harmony mod for **Solar Expanse** that adds a **SPREAD** column to
-the marketplace offer book, showing how far every offer is from the station's
-market value at a glance.
+the marketplace offer book and a **Suggested** price to the new-offer dialog,
+showing how far every offer is from the station's market value and what to ask
+for your own offer.
 
 The marketplace throws a lot at the player at once: dozens of resources, several
 stations, and prices that move as companies trade. Expecting anyone to remember
@@ -27,6 +28,9 @@ The arrow shape carries the direction as well as the colour, and six palettes
 - The same badge in the accept-offer dialog.
 - A line in the resource tooltip with the station's market value and the exact
   deviation.
+- A **Suggested: $X** line in the new-offer dialog, centered under the
+  price-per-unit field. It updates when you change station, resource or side of
+  the book.
 
 ## How Solar Expanse prices offers
 
@@ -42,6 +46,23 @@ directly, using the same MCP the game's own AI and `ObjectInfo.GetPrice` use.
 Because AI sell offers are always at or above market and buy offers always at or
 below, the direction is predictable; the **size** of the number is what tells
 you whether a deal is good.
+
+## Suggested price
+
+The new-offer dialog shows one suggested number, anchored to the **local
+station's** market value (the same value SPREAD and the tooltip use), not to the
+resource's base price:
+
+- **Sell offer** — `max(market, min(median AI sell price, market × 1.05))`.
+  It stays at or just above market, but below the median competing sell offer
+  where possible.
+- **Buy offer** — `min(market, max(median AI buy price, market × 0.95))`.
+  It stays at or just below market, but above the median competing buy offer
+  where possible.
+- **No competing offers** — the local market value is suggested.
+
+A single value is shown deliberately: a range adds decisions the player does
+not need when the goal is simply a sensible starting price.
 
 ## Palettes
 
@@ -82,7 +103,7 @@ direction, so colour is never the only signal.
 6. Start the game and check `BepInEx/LogOutput.log` for:
 
    ```
-   [Info   :Market Intelligence] Market Intelligence 1.0.0 loaded; 3 market UI patch(es) applied.
+   [Info   :Market Intelligence] Market Intelligence 1.1.0 loaded; 4 market UI patch(es) applied.
    ```
 
 ### Linux / Steam Deck (Proton)

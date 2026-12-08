@@ -23,7 +23,7 @@ namespace SolarExpanse.MarketIntelligence
     {
         public const string PluginGuid = "jason.solarexpanse.marketintelligence";
         public const string PluginName = "Market Intelligence";
-        public const string PluginVersion = "1.0.0";
+        public const string PluginVersion = "1.1.0";
 
         internal static ManualLogSource Log;
 
@@ -404,6 +404,9 @@ namespace SolarExpanse.MarketIntelligence
                     Plugin.Log.LogWarning("TakeOfferDialog.SetData or its fields were not found.");
                 }
             }
+
+            if (SuggestedPrice.Install(harmony))
+                patched++;
 
             return patched;
         }
