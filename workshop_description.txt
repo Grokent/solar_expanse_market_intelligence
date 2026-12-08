@@ -10,19 +10,17 @@ A SPREAD column between QTY and BUY / SELL that compares every offer to the stat
 
 The new-offer dialog now shows a Suggested: $X line centered under the price-per-unit box. It is anchored to the local station's market value and nudged toward the median competing offer on the other side of the book, so it works at Mars or a station as well as it does at Earth. A sell suggestion sits at or just above market; a buy suggestion sits at or just below market. With no competing offers it simply shows the local market value. The line updates when you change the station, resource or buy/sell side, and the dialog has been given a little more room so it does not crowd the quantity controls.
 
-Six colour palettes are built in, including deuteranopia, protanopia and tritanopia safe options, plus high contrast and monochrome. The arrow shape always shows the direction too, so colour is never the only signal.
+[h3]Colour palettes[/h3]
 
-[h3]Choosing a colourblind palette[/h3]
+Six colour palettes are built in: Default, Deuteranopia, Protanopia, Tritanopia, HighContrast and Monochrome. The arrow shape always shows the direction too, so colour is never the only signal.
 
-Start the game once with the mod installed. BepInEx then creates the config file:
+[h3]Choosing a palette[/h3]
 
-Windows:
-steamapps\common\Solar Expanse\BepInEx\config\jason.solarexpanse.marketintelligence.cfg
+Start the game once with the mod installed. BepInEx then creates the config file in your Solar Expanse folder:
 
-Linux / Steam Deck:
-~/.local/share/Steam/steamapps/common/Solar Expanse/BepInEx/config/jason.solarexpanse.marketintelligence.cfg
+BepInEx/config/jason.solarexpanse.marketintelligence.cfg
 
-Open that file in any text editor (Notepad is fine), find the [Display] section, and change:
+Open that file in any text editor, find the [Display] section, and change:
 
 Palette = Default
 
@@ -30,9 +28,16 @@ to one of: Deuteranopia, Protanopia, Tritanopia, HighContrast, Monochrome or Cus
 
 Save the file and restart the game. With Palette = Custom, the exact colours are set by AboveMarket and BelowMarket in the [Colors] section of the same file.
 
-[h3]Requires BepInEx 5 (Windows x64).[/h3]
-Linux / Steam Deck: install the Windows x64 BepInEx 5 build and add the launch option:
+[h3]Requirements[/h3]
+
+BepInEx 5, Windows x64 build.
+
+Linux / Steam Deck: use the Windows x64 BepInEx 5 build and add the launch option:
 WINEDLLOVERRIDES="winhttp=n,b" %command%
+
+Where your Solar Expanse folder usually is:
+Windows: steamapps\common\Solar Expanse
+Linux / Steam Deck: ~/.local/share/Steam/steamapps/common/Solar Expanse
 
 Version 1.1.0
 
