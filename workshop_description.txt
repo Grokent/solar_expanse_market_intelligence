@@ -14,8 +14,6 @@ The new-offer dialog now shows a Suggested: $X line centered under the price-per
 
 Six colour palettes are built in: Default, Deuteranopia, Protanopia, Tritanopia, HighContrast and Monochrome. The arrow shape always shows the direction too, so colour is never the only signal.
 
-[h3]Choosing a palette[/h3]
-
 Start the game once with the mod installed. BepInEx then creates the config file in your Solar Expanse folder:
 
 BepInEx/config/jason.solarexpanse.marketintelligence.cfg
